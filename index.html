@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Samuel C. Fourness | Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <strong>Samuel C. Fourness</strong>
+            <div class="nav-links">
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#projects">Projects</a>
+                <a href="#skills">Skills</a>
+                <a href="#experience">Experience</a>
+                <a href="#contact">Contact</a>
+                <button id="theme-button" type="button">Dark mode</button>
+            </div>
+        </nav>
+    </header>
+    <main>
+        <section id="home" class="home">
+            <img src="images/profile.png" alt="w/ wife at USMC Ball in Manhattan" width="140" height="140">
+            <div>
+                <h1>Samuel C. Fourness</h1>
+                <p>IT Management student | Marine Corps veteran | Operations and logistics</p>
+                <a class="button" href="#projects">View projects</a>
+            </div>
+        </section>
+        <section id="about">
+            <h2>About me</h2>
+            <p>I am an IT Management student at the University of Massachusetts Boston and a Marine Corps veteran. My military experience includes supervising personnel, coordinating equipment movements and managing training records. I am interested in roles that combine technology, operations and team leadership.</p>
+        </section>
+        <section id="projects">
+            <h2>Projects</h2>
+            <div class="filters">
+                <button id="filter-all" class="filter active" data-category="all" type="button">All</button>
+                <button id="filter-web" class="filter" data-category="Web" type="button">Web</button>
+                <button id="filter-data" class="filter" data-category="Data" type="button">Data</button>
+            </div>
+            <div id="project-list" class="project-list"></div>
+        </section>
+        <section id="skills">
+            <h2>Skills</h2>
+            <ul class="skills">
+                <li>Team leadership</li>
+                <li>Logistics coordination</li>
+                <li>Training administration</li>
+                <li>Data management</li>
+                <li>HTML, CSS and JavaScript fundamentals</li>
+            </ul>
+        </section>
+        <section id="experience">
+            <h2>Education and experience</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Where</th>
+                        <th>Role or degree</th>
+                        <th>Dates</th>
+                        <th>What you did</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>UMass Boston</td>
+                        <td>IT Management student</td>
+                        <td>2026–present</td>
+                        <td>Study information technology, business and web development.</td>
+                    </tr>
+                    <tr>
+                        <td>U.S. Marine Corps</td>
+                        <td>Heavy equipment operator; operations and training roles</td>
+                        <td>2018–2026</td>
+                        <td>Operated equipment, supervised personnel, coordinated movements and maintained training records.</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+        <section id="contact">
+            <h2>Contact</h2>
+            <p>Professional email: samuel.fourness001@umb.edu</p>
+            <form id="contact-form" novalidate>
+                <label for="name">Name</label>
+                <input id="name" type="text">
+                <p id="name-error" class="error"></p>
+                <label for="email">Email</label>
+                <input id="email" type="email">
+                <p id="email-error" class="error"></p>
+                <label for="message">Message</label>
+                <textarea id="message" rows="4" maxlength="200"></textarea>
+                <p id="counter">0/200</p>
+                <p id="message-error" class="error"></p>
+                <button type="submit">Send</button>
+            </form>
+            <p id="thanks" class="hidden"></p>
+        </section>
+    </main>
+    <footer>
+        <p>Samuel C. Fourness | <span id="year"></span> | <a href="https://www.umb.edu/">UMass Boston</a></p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
