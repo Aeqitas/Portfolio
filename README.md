@@ -15,7 +15,7 @@ This website is a professional portfolio intended for prospective employers. It 
 
 ## Live site
 
-Not published
+[Portfolio](https://aeqitas.github.io/Portfolio/)
 
 ## Features
 
