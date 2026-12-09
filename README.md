@@ -45,10 +45,12 @@ This website is a professional portfolio intended for prospective employers. It 
 - README.md: Contains the project documentation.
 
 ## What I learned
+### Samuel C. Fourness
 
 This project helped me better understand the division of responsibilities between HTML, CSS, and JavaScript. HTML establishes the structure of the page, while CSS determines its appearance and layout. I also learned how JavaScript can create and modify elements through the DOM without changing the original HTML file. Event listeners allow the page to respond to actions such as clicking buttons, typing, and submitting forms. Although I still find JavaScript more difficult than CSS or HTML, testing each feature individually helped me understand how the three work together.
 
 ## A problem I solved
+### Samuel C. Fourness
 
 During mobile testing, I found that the education and experience table was difficult to read because several words were broken across multiple lines. I adjusted the table styling within the mobile media query, reducing the font size and giving the final column more space. After refreshing the page and testing it again at phone width, the table was more readable and remained within the boundaries of the screen.
 
